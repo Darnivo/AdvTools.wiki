@@ -7,7 +7,7 @@
 ***
 
 
-# 1. Submitted evalution proposal
+# 1. Evalution proposal
 This project was created with the objective of comparing the performance of 3 drastically different maze traversal algorithm, those being Tremaux's, A* and Reinforcement Learning's Proximal Policy Optimization (PPO). The various game scenes simulate the different agents attempting to move from two opposite ends of mazes of different sizes. Their performance is measured in terms of Memory usage and how many steps was required to reach the end.
 
 
