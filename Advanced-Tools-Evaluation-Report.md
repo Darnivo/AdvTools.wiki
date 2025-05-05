@@ -1,4 +1,3 @@
-# Advanced Tools Evaluation Report
 **TTT Focus:** Artificial Intelligence — Pathfinding Algorithms <br>
 **By:** Darren Ivano Chandra - 578331 - ECM2V.Ea <br>
 **Module:** Advanced Tools (Unfam. territory) 2.3<br>
