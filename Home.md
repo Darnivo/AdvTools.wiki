@@ -27,7 +27,7 @@ Tremaux and A* is implemented using coding, whereas the MLAgent simulations are 
 > Warning: some model files are outdated and could not be used unless the MLAgent.cs script and in game agent settings are rolled back to a previous compatible version. 
 For the latest model, it was given 102 sensors (4 providing information about distance to target, the other sensors provide information about a 7x7 local grid around the agent at all times (7x7x2).
 
-MLTraining is done using a virtual python environment, where multiple agents are trained using parameters in [trainer_config.yaml](https://github.com/Darnivo/AdvTools/blob/main/config/trainer_config.yaml). where multiple builds of the [Training scene](https://github.com/Darnivo/AdvTools/blob/main/Assets/Scenes/Training.unity) is used perform training at once.
+MLTraining is done using a virtual python environment ([details available here](https://github.com/Darnivo/AdvTools/blob/main/README.md)), where multiple agents are trained using parameters in [trainer_config.yaml](https://github.com/Darnivo/AdvTools/blob/main/config/trainer_config.yaml). where multiple builds of the [Training scene](https://github.com/Darnivo/AdvTools/blob/main/Assets/Scenes/Training.unity) is used perform training at once.
 
 The last model used the following training command, and was trained for just under 3 hours and about 1.5 Million steps: <br>
 ```mlagents-learn config/trainer_config.yaml --env=ml-agents/build/MLMaze.exe --num-envs=8 --run-id=maze_v11 --no-graphics --force```
@@ -47,6 +47,7 @@ primarily used to prematurely stop any stuck ML Agent)
 - Performance data taken per tick: FrameTime, TotalTime, Steps, FPS, MemoryUsage,
 AvgFPS, MinFPS, MaxFPS.
 ```
+> A run performance sample file can be viewed [here](https://github.com/Darnivo/AdvTools/blob/main/DataAnalysis/Example_run_file.csv)
 
 # 4. Big O Analysis
 1. **Eller’s Algorithm**: Runs in O(n²) time for square mazes and O(w × h) for rectangular ones. It’s also efficient in memory, with a space complexity of O(n) due to its row-by-row processing.
