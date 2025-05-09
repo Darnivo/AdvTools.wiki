@@ -23,6 +23,9 @@ This project explores three pathfinding approaches:
 ## Agents
 All agents inherits basic functions related to traversal and performance recording from [AgentBase.cs](https://github.com/Darnivo/AdvTools/blob/main/Assets/Scripts/AgentBase.cs), which itself inherits from the **Agent** class built-into ML-Agents.
 
+![image](https://github.com/user-attachments/assets/922c3b0d-624e-4e2b-abc3-0cf00f4441ba)
+<br>
+
 Tremaux and A* is implemented using coding, whereas the MLAgent simulations are done using [.onnx model files](https://github.com/Darnivo/AdvTools/tree/main/Assets/ML-Agents/Models) 
 > Warning: some model files are outdated and could not be used unless the MLAgent.cs script and in game agent settings are rolled back to a previous compatible version. 
 For the latest model, it was given 102 sensors (4 providing information about distance to target, the other sensors provide information about a 7x7 local grid around the agent at all times (7x7x2).
